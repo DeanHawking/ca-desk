@@ -1,0 +1,13 @@
+target
+
+# A real CA must never get into the repository
+pki/
+.ca-desk/
+vars
+*.key
+*.p12
+*.pfx
+*.pem
+*.crt
+*.req
+*.csr

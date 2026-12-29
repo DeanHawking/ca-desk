@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gresources>
+  <gresource prefix="/io/github/cadesk/CaDesk">
+    <file>icons/128x128/apps/io.github.cadesk.CaDesk.png</file>
+    <file>icons/16x16/actions/cadesk-application-certificate-symbolic.symbolic.png</file>
+    <file>icons/16x16/actions/cadesk-channel-secure-symbolic.symbolic.png</file>
+    <file>icons/16x16/actions/cadesk-dialog-warning-symbolic.symbolic.png</file>
+    <file>icons/16x16/actions/cadesk-document-edit-symbolic.symbolic.png</file>
+    <file>icons/16x16/actions/cadesk-edit-copy-symbolic.symbolic.png</file>
+    <file>icons/16x16/actions/cadesk-go-next-symbolic.symbolic.png</file>
+    <file>icons/16x16/actions/cadesk-list-add-symbolic.symbolic.png</file>
+    <file>icons/16x16/actions/cadesk-mail-unread-symbolic.symbolic.png</file>
+    <file>icons/16x16/actions/cadesk-object-select-symbolic.symbolic.png</file>
+    <file>icons/16x16/actions/cadesk-open-menu-symbolic.symbolic.png</file>
+    <file>icons/16x16/actions/cadesk-user-trash-symbolic.symbolic.png</file>
+    <file>icons/256x256/apps/io.github.cadesk.CaDesk.png</file>
+    <file>icons/32x32/actions/cadesk-application-certificate-symbolic.symbolic.png</file>
+    <file>icons/32x32/actions/cadesk-channel-secure-symbolic.symbolic.png</file>
+    <file>icons/32x32/actions/cadesk-dialog-warning-symbolic.symbolic.png</file>
+    <file>icons/32x32/actions/cadesk-document-edit-symbolic.symbolic.png</file>
+    <file>icons/32x32/actions/cadesk-edit-copy-symbolic.symbolic.png</file>
+    <file>icons/32x32/actions/cadesk-go-next-symbolic.symbolic.png</file>
+    <file>icons/32x32/actions/cadesk-list-add-symbolic.symbolic.png</file>
+    <file>icons/32x32/actions/cadesk-mail-unread-symbolic.symbolic.png</file>
+    <file>icons/32x32/actions/cadesk-object-select-symbolic.symbolic.png</file>
+    <file>icons/32x32/actions/cadesk-open-menu-symbolic.symbolic.png</file>
+    <file>icons/32x32/actions/cadesk-user-trash-symbolic.symbolic.png</file>
+    <file>icons/64x64/actions/cadesk-application-certificate-symbolic.symbolic.png</file>
+    <file>icons/64x64/actions/cadesk-channel-secure-symbolic.symbolic.png</file>
+    <file>icons/64x64/actions/cadesk-dialog-warning-symbolic.symbolic.png</file>
+    <file>icons/64x64/actions/cadesk-document-edit-symbolic.symbolic.png</file>
+    <file>icons/64x64/actions/cadesk-edit-copy-symbolic.symbolic.png</file>
+    <file>icons/64x64/actions/cadesk-go-next-symbolic.symbolic.png</file>
+    <file>icons/64x64/actions/cadesk-list-add-symbolic.symbolic.png</file>
+    <file>icons/64x64/actions/cadesk-mail-unread-symbolic.symbolic.png</file>
+    <file>icons/64x64/actions/cadesk-object-select-symbolic.symbolic.png</file>
+    <file>icons/64x64/actions/cadesk-open-menu-symbolic.symbolic.png</file>
+    <file>icons/64x64/actions/cadesk-user-trash-symbolic.symbolic.png</file>
+    <file>icons/64x64/apps/io.github.cadesk.CaDesk.png</file>
+  </gresource>
+</gresources>

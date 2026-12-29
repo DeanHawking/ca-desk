@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=CA Desk
+Comment=Manage certificates with Easy-RSA
+Exec=ca-desk
+Icon=io.github.cadesk.CaDesk
+Categories=System;Security;
+Keywords=certificate;pki;tls;openssl;easyrsa;
+StartupNotify=true
